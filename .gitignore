@@ -1,0 +1,24 @@
+# Ignore all new paths unless explicitly listed here.
+/*
+!/.gitignore
+!/HANDOFF.md
+!/QUICKSTART.md
+!/README.md
+!/RUNTIME.sha256
+!/audit.lock
+!/blackwell-215.lock
+!/checks.py
+!/cpu.lock
+!/cuda.lock
+!/example.jsonl
+!/glm.py
+!/gpu-test-blackwell.sh
+!/guard.py
+!/pipeline.sh
+!/prepare.py
+!/run.sh
+!/snapshot.json
+!/test_guard.py
+!/test_literals.py
+!/test_resume.py
+!/train.py

@@ -1,0 +1,2 @@
+{"messages":[{"role":"system","content":"Отвечай по-русски."},{"role":"user","content":"Как звучит снег?"},{"role":"assistant","content":"Скрипит под ботинками."},{"role":"user","content":"А в полёте?"},{"role":"assistant","content":"Тише, чем мы умеем слушать. ❄️"}]}
+{"conversations":[{"from":"human","value":"Что такое MoE?"},{"from":"gpt","value":"В такой сети маршрутизатор выбирает экспертов для каждого токена."}]}
